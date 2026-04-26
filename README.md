@@ -41,3 +41,26 @@ Le projet utilise Git et GitHub pour la gestion de version et le travail collabo
 git pull origin develop
 git merge develop
 ```
+
+# DS2 : Projet Docker et CI/CD avec GitHub Actions
+
+Ce projet intègre désormais Docker pour la conteneurisation et GitHub Actions pour l'intégration et le déploiement continu.
+
+## Prérequis Docker
+
+Pour exécuter ce projet localement, vous devez avoir installé :
+- **Docker** : version 20.10.x ou ultérieure.
+- **Docker Compose** : version 1.29.x ou ultérieure (ou Docker Desktop qui inclut les deux).
+
+## Lancement avec Docker Compose
+
+```bash
+# Lancer les conteneurs en arrière-plan
+docker-compose up -d
+
+# Voir les logs
+docker-compose logs -f
+
+# Arrêter les conteneurs
+docker-compose down
+```

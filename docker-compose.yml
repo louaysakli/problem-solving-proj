@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    image: problem-solving-proj:latest
+    container_name: web_front
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    networks:
+      - my_network
+
+  # Service Bonus : Base de données Redis pour simuler une architecture multi-services
+  db:
+    image: redis:alpine
+    container_name: redis_db
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
+    networks:
+      - my_network
+
+networks:
+  my_network:
+    driver: bridge
